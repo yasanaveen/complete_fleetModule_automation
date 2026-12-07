@@ -22,7 +22,6 @@ public class BaseClass {
 	public void setUp() {
 
 		log = LogManager.getLogger(this.getClass());
-
 		driver = new ChromeDriver();
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
