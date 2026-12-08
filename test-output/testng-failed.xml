@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testCases.Tc0002FleetAddTyre">
+      <class name="testCases.Tc_0001UpdateRTODetails">
         <methods>
           <include name="setUp"/>
-          <include name="FleetLandingPageTest"/>
+          <include name="updateRTODetails"/>
           <include name="tearDown"/>
         </methods>
-      </class> <!-- testCases.Tc0002FleetAddTyre -->
+      </class> <!-- testCases.Tc_0001UpdateRTODetails -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

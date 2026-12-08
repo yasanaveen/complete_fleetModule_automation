@@ -1,12 +1,6 @@
-2026-10-12 07:18:51 INFO  PendingRequestTestclass:30 - Browser launched and navigated to login page
-2026-10-12 07:18:51 INFO  PendingRequestTestclass:34 - Entered username and password
-2026-10-12 07:18:51 INFO  PendingRequestTestclass:35 - Clicking on login button
-2026-10-12 07:18:52 INFO  PendingRequestTestclass:15 - Clicked on Fleet Module
-2026-10-12 07:28:27 INFO  PendingRequestAssignmentTabTestclass:30 - Browser launched and navigated to login page
-2026-10-12 07:28:27 INFO  PendingRequestAssignmentTabTestclass:34 - Entered username and password
-2026-10-12 07:28:27 INFO  PendingRequestAssignmentTabTestclass:35 - Clicking on login button
-2026-10-12 07:28:27 INFO  PendingRequestAssignmentTabTestclass:15 - Clicked on Fleet Module
-2026-10-12 07:53:39 INFO  PendingRequestBranchTransferTestclass:30 - Browser launched and navigated to login page
-2026-10-12 07:53:39 INFO  PendingRequestBranchTransferTestclass:34 - Entered username and password
-2026-10-12 07:53:39 INFO  PendingRequestBranchTransferTestclass:35 - Clicking on login button
-2026-10-12 07:53:40 INFO  PendingRequestBranchTransferTestclass:16 - Clicked on Fleet Module
+2026-12-07 12:56:53 INFO  Tc0002FleetAddTyre:30 - Browser launched and navigated to login page
+2026-12-07 12:56:53 INFO  Tc0002FleetAddTyre:34 - Entered username and password
+2026-12-07 12:56:53 INFO  Tc0002FleetAddTyre:35 - Clicking on login button
+2026-12-07 13:04:45 INFO  Tc_0001UpdateRTODetails:30 - Browser launched and navigated to login page
+2026-12-07 13:04:46 INFO  Tc_0001UpdateRTODetails:34 - Entered username and password
+2026-12-07 13:04:46 INFO  Tc_0001UpdateRTODetails:35 - Clicking on login button
